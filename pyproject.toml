@@ -1,0 +1,30 @@
+[project]
+name = "ei-research"
+version = "0.1.0"
+description = "research docker"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "basemap==1.4.1",
+    "beautifulsoup4==4.14.3",
+    "cdsapi==0.7.7",
+    "click==8.2.1",
+    "dotenv>=0.9.9",
+    "fastparquet==2024.11.0",
+    "h5py==3.15.1",
+    "netcdf4==1.7.3",
+    "numpy>=1.26.0,<2.0.0",
+    "openpyxl==3.1.5",
+    "pandas==2.3.3",
+    "paramiko==4.0.0",
+    "pendulum>=3.1.0",
+    "polars==1.38.1",
+    "pyarrow==22.0.0",
+    "pygrib==2.1.8",
+    "pyyaml>=6.0.2",
+    "rich==14.1.0",
+    "ruff>=0.11.9",
+    "scikit-learn>=1.6.1",
+    "seaborn==0.13.2",
+]
+
+

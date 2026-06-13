@@ -1,0 +1,25 @@
+services:
+    kaq-test:
+      image: kaq:${TAG}
+      container_name: kaq-${TAG}
+      ports:
+        - "${CONNECT_HOST_PORT}:22"
+      volumes:
+        - ./:/opt/kaq-test
+        - /home/nas_160:/home/nas_160
+        - /home/nas_130:/home/nas_130
+      build:
+        context: ./
+        args:
+          USER_NAME: "${USER_NAME}"
+          USER_PASSWORD: "${USER_PASSWORD}"
+          USER_UID: "${USER_UID}"
+          USER_GID: "${USER_GID}"
+      stdin_open: true
+      tty: true
+      privileged: true
+      init: true
+      command: >
+        bash -c "
+        service ssh start &&
+        tail -f /dev/null"
