@@ -1,0 +1,21 @@
+# .gitignore 파일에 작성할 내용 (미세먼지 연구 전용)
+
+## 대용량 원시 데이터
+data/raw/
+*.csv
+*.nc # NetCDF (기상/대기 모델 출력)
+*.h5 # HDF5 (에어로졸 측정 데이터)
+*.mat # MATLAB 데이터
+
+## Python 임시 파일
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+.env # API 키 등 환경변수 (절대 올리지 말 것!)
+
+## OS / 에디터 파일
+.DS_Store # macOS
+Thumbs.db # Windows
+.vscode/
+*.swp
